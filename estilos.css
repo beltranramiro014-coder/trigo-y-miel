@@ -1,0 +1,174 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdfdf6;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Login */
+.login-container {
+    margin: 100px auto;
+    width: 300px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #ccc;
+}
+.login-container h2 {
+    margin-bottom: 20px;
+}
+.login-container input {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.login-container button {
+    padding: 10px 20px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.error {
+    color: red;
+}
+
+/* Header */
+header {
+    background: #e6ffe6;
+    padding: 20px;
+    border-bottom: 2px solid #ccc;
+}
+header h1 {
+    margin: 0;
+    color: #2d6a4f;
+}
+
+/* Buscador */
+.buscador {
+    margin: 20px;
+}
+.buscador input {
+    width: 60%;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+.buscador button {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+/* Productos */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.producto {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0px 0px 10px #ccc;
+}
+.producto img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+.producto h3 {
+    margin: 10px 0 5px 0;
+}
+.btn-novedades {
+    background-color: #ff9800; /* Naranja llamativo */
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-left: 15px;
+}
+
+.btn-novedades:hover {
+    background-color: #e68900;
+}
+
+.btn-volver {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-volver:hover {
+    background-color: #3e8e41;
+}
+
+/* Botón hamburguesa */
+.menu-toggle {
+  font-size: 28px;
+  cursor: pointer;
+  position: fixed;
+  top: 15px;
+  left: 20px;
+  z-index: 1100;
+  color: #333;
+}
+
+/* Sidebar oculto por defecto */
+#sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px; /* Oculto */
+  width: 250px;
+  height: 100%;
+  background: #2c3e50;
+  padding-top: 60px;
+  transition: 0.3s;
+  z-index: 1000;
+}
+
+#sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+#sidebar ul li {
+  margin: 20px 0;
+}
+
+#sidebar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  display: block;
+  padding: 10px 20px;
+  transition: 0.2s;
+}
+
+#sidebar ul li a:hover {
+  background: #34495e;
+  border-radius: 6px;
+}
+
+/* Cuando está activo */
+#sidebar.active {
+  left: 0;
+}
+
